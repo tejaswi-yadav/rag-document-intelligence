@@ -1,6 +1,6 @@
 # rag-document-intelligence
 
-PDF in, chunks in postgres with pgvector, search with a text question. Embeddings from Ollama `nomic-embed-text`. CLI only for now, no answer endpoint yet.
+PDF in, chunks in postgres with pgvector, search with a text question. Embeddings from Ollama `nomic-embed-text`. Answers use Ollama chat (`llama3.2`) with retrieved chunks; low scores get a refusal.
 
 ## Setup
 
@@ -20,5 +20,14 @@ PDFs go in `data/sample_docs/`. Activate the venv and from the project root:
 
     python scripts/ingest_cli.py data\sample_docs\yourfile.pdf
     python scripts/search_cli.py "your question"
+
+Ask (retrieve + Ollama chat):
+
+    ollama pull llama3.2
+    python scripts/ask_cli.py "Go open source"
+
+API:
+
+    uvicorn app.main:app --reload --port 8000
 
 Postgres on localhost:5432. If you `docker compose down -v`, ingest again.
