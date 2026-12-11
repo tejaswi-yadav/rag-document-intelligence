@@ -1,0 +1,47 @@
+[
+  {
+    "id": "go_opensource_when",
+    "question": "When was Go released as open source?",
+    "expect_refused": false,
+    "answer_contains_any": ["2009", "November"]
+  },
+  {
+    "id": "go_created_where",
+    "question": "At which company was the Go language created?",
+    "expect_refused": false,
+    "answer_contains_any": ["Google", "2007", "go.pdf_p1", "page 1"]
+  },
+  {
+    "id": "docker_language",
+    "question": "The paper says Docker and Kubernetes are core cloud technologies written in which language?",
+    "expect_refused": false,
+    "answer_contains_any": ["Go", "go"]
+  },
+  {
+    "id": "go118_when",
+    "question": "When was Go 1.18 released?",
+    "expect_refused": false,
+    "answer_contains_any": ["2022", "March"]
+  },
+  {
+    "id": "concurrency_motivation",
+    "question": "Why did Go include built-in concurrency support?",
+    "expect_refused": false,
+    "answer_contains_any": ["multicore", "concurrency", "core"]
+  },
+  {
+    "id": "offtopic_stock",
+    "question": "What is Apple's stock price in 2099?",
+    "expect_refused": true
+  },
+  {
+    "id": "offtopic_worldcup",
+    "question": "Who won the FIFA World Cup in 2050?",
+    "expect_refused": true
+  },
+  {
+    "id": "offtopic_recipe",
+    "question": "Give me a recipe for chocolate cake.",
+    "expect_refused": true
+  }
+]

@@ -30,4 +30,8 @@ API:
 
     uvicorn app.main:app --reload --port 8000
 
+Eval (fixed questions in `eval/questions.json`):
+
+    python scripts/eval_run.py --report docs/EVAL_RESULTS.md
+
 Postgres on localhost:5432. If you `docker compose down -v`, ingest again.
